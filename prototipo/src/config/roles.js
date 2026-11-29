@@ -16,11 +16,11 @@ export const FIXED_SCREENS = [
   { id: 'fila', label: 'Fila de Triagem', route: '/fila-triagem', icon: 'list-ordered', section: 'Atendimento' },
   { id: 'pacientes', label: 'Pacientes', route: '/pacientes', icon: 'users', section: 'Atendimento' },
   { id: 'agenda', label: 'Agenda', route: '/agenda', icon: 'calendar', section: 'Atendimento' },
-  { id: 'voluntarios', label: 'Psicólogos Voluntários', route: '/psicologos-voluntarios', icon: 'user-check', section: 'Equipe' },
-  { id: 'perfis', label: 'Perfis', route: '/perfis', icon: 'users-round', section: 'Equipe' },
+  { id: 'voluntarios', label: 'Psicólogos Voluntários', route: '/psicologos-voluntarios', icon: 'hand-heart', section: 'Equipe' },
+  { id: 'perfis', label: 'Perfis', route: '/perfis', icon: 'shield-check', section: 'Equipe' },
   { id: 'acessos', label: 'Gestão de Acessos', route: '/gestao-acessos', icon: 'key-round', section: 'Equipe' },
-  { id: 'documentos', label: 'Documentos', route: '/documentos', icon: 'file-text', section: 'Sistema' },
-  { id: 'automacao', label: 'Configurações', route: '/configuracoes', icon: 'settings', section: 'Sistema' },
+  { id: 'documentos', label: 'Modelos de Documentos', route: '/documentos', icon: 'files', section: 'Sistema' },
+  { id: 'automacao', label: 'Configurações', route: '/configuracoes', icon: 'gear', section: 'Sistema' },
   { id: 'meuPerfil', label: 'Meu Perfil', route: '/meu-perfil', icon: 'user-circle', section: 'Conta' }
 ];
 
